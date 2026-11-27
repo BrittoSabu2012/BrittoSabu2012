@@ -10,7 +10,8 @@ I am a **14-year-old student, home baker, and aspiring cook** living in **Qatar*
 ### 🔗 Connect With Me
 * **Links Hub:** [linktr.ee/sabubritto](https://linktr.ee/sabubritto)
 * **Personal Bio:** [about.me/sabubritto](https://about.me/sabubritto)
-* **Biography Page:** [EverybodyWiki — Britto Sabu](https://en.everybodywiki.com/Britto_Sabu)
+* **Blog & Articles:** [Medium — Britto Sabu](https://medium.com/@sabubritto)
 * **Instagram:** [@wtf.britttooooo](https://www.instagram.com/wtf.britttooooo/)
+
 
 -->
