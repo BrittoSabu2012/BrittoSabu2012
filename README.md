@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Britto Sabu 👋
 
-<!--
-**BrittoSabu2012/BrittoSabu2012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a **14-year-old student, home baker, and aspiring cook** living in **Qatar**, currently studying in **Class 9F at Loyola International School**.
 
-Here are some ideas to get you started:
+### 🍪 What I Do
+* **Home Baking & Cooking:** Experimenting with recipes from scratch—especially homemade cookies and traditional spiced curries.
+* **Music & Culture:** Exploring and listening to Indian and Arabic music.
+* **Digital Projects:** Building clean personal pages, writing about my cooking experiments, and learning how web profiles connect across search engines.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### 🔗 Connect With Me
+* **Links Hub:** [linktr.ee/sabubritto](https://linktr.ee/sabubritto)
+* **Personal Bio:** [about.me/sabubritto](https://about.me/sabubritto)
+* **Biography Page:** [EverybodyWiki — Britto Sabu](https://en.everybodywiki.com/Britto_Sabu)
+* **Instagram:** [@wtf.britttooooo](https://www.instagram.com/wtf.britttooooo/)
+
 -->
